@@ -1,0 +1,4 @@
+asset_id,low_vol,high_vol,low_weight,high_weight,method
+ALP01,0.15611594295324588,0.324240804595203,0.5,0.5,constant risk-neutral mixture
+ALP02,0.22257560733194995,0.4622724152278961,0.5,0.5,constant risk-neutral mixture
+ALP06,0.14116684565633494,0.29319267944008026,0.5,0.5,constant risk-neutral mixture

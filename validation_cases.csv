@@ -1,0 +1,219 @@
+test_id,test,inputs,formula,expected,tolerance,expected_error,application_actual,application_status
+DX001,BSM independent quadrature,"[65.42427158901765, 65.42427158901765, 0.06, 0.015, 0.2401783737742244, 0.2465753424657534, ""call""]",discounted normal integral,3.4553625306426308,1e-07,,,PENDING
+DX002,delta,"[65.42427158901765, 65.42427158901765, 0.06, 0.015, 0.2401783737742244, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.5586002383749535,0.0001,,,PENDING
+DX003,gamma,"[65.42427158901765, 65.42427158901765, 0.06, 0.015, 0.2401783737742244, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.05034947669985483,0.0001,,,PENDING
+DX004,vega_unit,"[65.42427158901765, 65.42427158901765, 0.06, 0.015, 0.2401783737742244, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,12.763103708034974,0.0001,,,PENDING
+DX005,theta_year,"[65.42427158901765, 65.42427158901765, 0.06, 0.015, 0.2401783737742244, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,-7.653242447732864,0.0001,,,PENDING
+DX006,rho_unit,"[65.42427158901765, 65.42427158901765, 0.06, 0.015, 0.2401783737742244, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,8.15933864576474,0.0001,,,PENDING
+DX007,BSM independent quadrature,"[65.42427158901765, 65.42427158901765, 0.06, 0.015, 0.2401783737742244, 0.2465753424657534, ""put""]",discounted normal integral,2.7360998188542043,1e-07,,,PENDING
+DX008,delta,"[65.42427158901765, 65.42427158901765, 0.06, 0.015, 0.2401783737742244, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-0.43770796299550346,0.0001,,,PENDING
+DX009,gamma,"[65.42427158901765, 65.42427158901765, 0.06, 0.015, 0.2401783737742244, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,0.05034947669985483,0.0001,,,PENDING
+DX010,vega_unit,"[65.42427158901765, 65.42427158901765, 0.06, 0.015, 0.2401783737742244, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,12.763103708034974,0.0001,,,PENDING
+DX011,theta_year,"[65.42427158901765, 65.42427158901765, 0.06, 0.015, 0.2401783737742244, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-4.763174984562979,0.0001,,,PENDING
+DX012,rho_unit,"[65.42427158901765, 65.42427158901765, 0.06, 0.015, 0.2401783737742244, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-7.73576493695697,0.0001,,,PENDING
+DX013,BSM independent quadrature,"[135.6484397432897, 135.6484397432897, 0.06, 0.015, 0.342424011279923, 0.2465753424657534, ""call""]",discounted normal integral,9.871071840879573,1e-07,,,PENDING
+DX014,delta,"[135.6484397432897, 135.6484397432897, 0.06, 0.015, 0.342424011279923, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.5576593985857015,0.0001,,,PENDING
+DX015,gamma,"[135.6484397432897, 135.6484397432897, 0.06, 0.015, 0.342424011279923, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.017039084397828766,0.0001,,,PENDING
+DX016,vega_unit,"[135.6484397432897, 135.6484397432897, 0.06, 0.015, 0.342424011279923, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,26.472180479683274,0.0001,,,PENDING
+DX017,theta_year,"[135.6484397432897, 135.6484397432897, 0.06, 0.015, 0.342424011279923, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,-21.19300687990113,0.0001,,,PENDING
+DX018,rho_unit,"[135.6484397432897, 135.6484397432897, 0.06, 0.015, 0.342424011279923, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,16.218383544358062,0.0001,,,PENDING
+DX019,BSM independent quadrature,"[135.6484397432897, 135.6484397432897, 0.06, 0.015, 0.342424011279923, 0.2465753424657534, ""put""]",discounted normal integral,8.379777215048296,1e-07,,,PENDING
+DX020,delta,"[135.6484397432897, 135.6484397432897, 0.06, 0.015, 0.342424011279923, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-0.4386488027847556,0.0001,,,PENDING
+DX021,gamma,"[135.6484397432897, 135.6484397432897, 0.06, 0.015, 0.342424011279923, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,0.017039084397828766,0.0001,,,PENDING
+DX022,vega_unit,"[135.6484397432897, 135.6484397432897, 0.06, 0.015, 0.342424011279923, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,26.472180479683274,0.0001,,,PENDING
+DX023,theta_year,"[135.6484397432897, 135.6484397432897, 0.06, 0.015, 0.342424011279923, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-15.200840171580449,0.0001,,,PENDING
+DX024,rho_unit,"[135.6484397432897, 135.6484397432897, 0.06, 0.015, 0.342424011279923, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-16.73797879924826,0.0001,,,PENDING
+DX025,BSM independent quadrature,"[116.58051255132898, 116.58051255132898, 0.06, 0.015, 0.2171797625482076, 0.2465753424657534, ""call""]",discounted normal integral,5.63426481718263,1e-07,,,PENDING
+DX026,delta,"[116.58051255132898, 116.58051255132898, 0.06, 0.015, 0.2171797625482076, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.5602270105576179,0.0001,,,PENDING
+DX027,gamma,"[116.58051255132898, 116.58051255132898, 0.06, 0.015, 0.2171797625482076, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.031227993616605783,0.0001,,,PENDING
+DX028,vega_unit,"[116.58051255132898, 116.58051255132898, 0.06, 0.015, 0.2171797625482076, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,22.72819786778431,0.0001,,,PENDING
+DX029,theta_year,"[116.58051255132898, 116.58051255132898, 0.06, 0.015, 0.2171797625482076, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,-12.610287201846123,0.0001,,,PENDING
+DX030,rho_unit,"[116.58051255132898, 116.58051255132898, 0.06, 0.015, 0.2171797625482076, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,14.714947533383816,0.0001,,,PENDING
+DX031,BSM independent quadrature,"[116.58051255132898, 116.58051255132898, 0.06, 0.015, 0.2171797625482076, 0.2465753424657534, ""put""]",discounted normal integral,4.35259956416926,1e-07,,,PENDING
+DX032,delta,"[116.58051255132898, 116.58051255132898, 0.06, 0.015, 0.2171797625482076, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-0.43608119081283914,0.0001,,,PENDING
+DX033,gamma,"[116.58051255132898, 116.58051255132898, 0.06, 0.015, 0.2171797625482076, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,0.031227993616605783,0.0001,,,PENDING
+DX034,vega_unit,"[116.58051255132898, 116.58051255132898, 0.06, 0.015, 0.2171797625482076, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,22.72819786778431,0.0001,,,PENDING
+DX035,theta_year,"[116.58051255132898, 116.58051255132898, 0.06, 0.015, 0.2171797625482076, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-7.460431682158201,0.0001,,,PENDING
+DX036,rho_unit,"[116.58051255132898, 116.58051255132898, 0.06, 0.015, 0.2171797625482076, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-13.60878122542782,0.0001,,,PENDING
+DX037,BSM independent quadrature,"[225.9370973940932, 225.9370973940932, 0.06, 0.015, 0.2359142327507492, 0.2465753424657534, ""call""]",discounted normal integral,11.744858766096556,1e-07,,,PENDING
+DX038,delta,"[225.9370973940932, 225.9370973940932, 0.06, 0.015, 0.2359142327507492, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.5588449509809629,0.0001,,,PENDING
+DX039,gamma,"[225.9370973940932, 225.9370973940932, 0.06, 0.015, 0.2359142327507492, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.014841735353746131,0.0001,,,PENDING
+DX040,vega_unit,"[225.9370973940932, 225.9370973940932, 0.06, 0.015, 0.2359142327507492, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,44.0720813727467,0.0001,,,PENDING
+DX041,theta_year,"[225.9370973940932, 225.9370973940932, 0.06, 0.015, 0.2359142327507492, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,-26.060454254425363,0.0001,,,PENDING
+DX042,rho_unit,"[225.9370973940932, 225.9370973940932, 0.06, 0.015, 0.2359142327507492, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,28.237548662109003,0.0001,,,PENDING
+DX043,BSM independent quadrature,"[225.9370973940932, 225.9370973940932, 0.06, 0.015, 0.2359142327507492, 0.2465753424657534, ""put""]",discounted normal integral,9.26094682610392,1e-07,,,PENDING
+DX044,delta,"[225.9370973940932, 225.9370973940932, 0.06, 0.015, 0.2359142327507492, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-0.4374632503894942,0.0001,,,PENDING
+DX045,gamma,"[225.9370973940932, 225.9370973940932, 0.06, 0.015, 0.2359142327507492, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,0.014841735353746131,0.0001,,,PENDING
+DX046,vega_unit,"[225.9370973940932, 225.9370973940932, 0.06, 0.015, 0.2359142327507492, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,44.0720813727467,0.0001,,,PENDING
+DX047,theta_year,"[225.9370973940932, 225.9370973940932, 0.06, 0.015, 0.2359142327507492, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-16.079854730084236,0.0001,,,PENDING
+DX048,rho_unit,"[225.9370973940932, 225.9370973940932, 0.06, 0.015, 0.2359142327507492, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-26.65482505537602,0.0001,,,PENDING
+DX049,BSM independent quadrature,"[444.9615838957057, 444.9615838957057, 0.06, 0.015, 0.2827868803500781, 0.2465753424657534, ""call""]",discounted normal integral,27.20027431952324,1e-07,,,PENDING
+DX050,delta,"[444.9615838957057, 444.9615838957057, 0.06, 0.015, 0.2827868803500781, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.5572487363508124,0.0001,,,PENDING
+DX051,gamma,"[444.9615838957057, 444.9615838957057, 0.06, 0.015, 0.2827868803500781, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.006290880646562841,0.0001,,,PENDING
+DX052,vega_unit,"[444.9615838957057, 444.9615838957057, 0.06, 0.015, 0.2827868803500781, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,86.849112016761,0.0001,,,PENDING
+DX053,theta_year,"[444.9615838957057, 444.9615838957057, 0.06, 0.015, 0.2827868803500781, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,-59.327721426957964,0.0001,,,PENDING
+DX054,rho_unit,"[444.9615838957057, 444.9615838957057, 0.06, 0.015, 0.2827868803500781, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,54.43249463778446,0.0001,,,PENDING
+DX055,BSM independent quadrature,"[444.9615838957057, 444.9615838957057, 0.06, 0.015, 0.2827868803500781, 0.2465753424657534, ""put""]",discounted normal integral,22.308446444312736,1e-07,,,PENDING
+DX056,delta,"[444.9615838957057, 444.9615838957057, 0.06, 0.015, 0.2827868803500781, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-0.43905946501964466,0.0001,,,PENDING
+DX057,gamma,"[444.9615838957057, 444.9615838957057, 0.06, 0.015, 0.2827868803500781, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,0.006290880646562841,0.0001,,,PENDING
+DX058,vega_unit,"[444.9615838957057, 444.9615838957057, 0.06, 0.015, 0.2827868803500781, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,86.849112016761,0.0001,,,PENDING
+DX059,theta_year,"[444.9615838957057, 444.9615838957057, 0.06, 0.015, 0.2827868803500781, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-39.67188170961699,0.0001,,,PENDING
+DX060,rho_unit,"[444.9615838957057, 444.9615838957057, 0.06, 0.015, 0.2827868803500781, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-53.672804734649176,0.0001,,,PENDING
+DX061,BSM independent quadrature,"[196.52401697657288, 196.52401697657288, 0.06, 0.015, 0.2575175702486425, 0.2465753424657534, ""call""]",discounted normal integral,11.0442167000738,1e-07,,,PENDING
+DX062,delta,"[196.52401697657288, 196.52401697657288, 0.06, 0.015, 0.2575175702486425, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.5578303702251503,0.0001,,,PENDING
+DX063,gamma,"[196.52401697657288, 196.52401697657288, 0.06, 0.015, 0.2575175702486425, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.015637752488488813,0.0001,,,PENDING
+DX064,vega_unit,"[196.52401697657288, 196.52401697657288, 0.06, 0.015, 0.2575175702486425, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,38.34971237647312,0.0001,,,PENDING
+DX065,theta_year,"[196.52401697657288, 196.52401697657288, 0.06, 0.015, 0.2575175702486425, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,-24.296340119036422,0.0001,,,PENDING
+DX066,rho_unit,"[196.52401697657288, 196.52401697657288, 0.06, 0.015, 0.2575175702486425, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,24.308099617340112,0.0001,,,PENDING
+DX067,BSM independent quadrature,"[196.52401697657288, 196.52401697657288, 0.06, 0.015, 0.2575175702486425, 0.2465753424657534, ""put""]",discounted normal integral,8.883666892655654,1e-07,,,PENDING
+DX068,delta,"[196.52401697657288, 196.52401697657288, 0.06, 0.015, 0.2575175702486425, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-0.4384778311453068,0.0001,,,PENDING
+DX069,gamma,"[196.52401697657288, 196.52401697657288, 0.06, 0.015, 0.2575175702486425, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,0.015637752488488813,0.0001,,,PENDING
+DX070,vega_unit,"[196.52401697657288, 196.52401697657288, 0.06, 0.015, 0.2575175702486425, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,38.34971237647312,0.0001,,,PENDING
+DX071,theta_year,"[196.52401697657288, 196.52401697657288, 0.06, 0.015, 0.2575175702486425, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-15.615041062880321,0.0001,,,PENDING
+DX072,rho_unit,"[196.52401697657288, 196.52401697657288, 0.06, 0.015, 0.2575175702486425, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-23.43824177042633,0.0001,,,PENDING
+DX073,BSM independent quadrature,"[184.2773943455044, 184.2773943455044, 0.06, 0.015, 0.2140490102035526, 0.2465753424657534, ""call""]",discounted normal integral,8.793544052783234,1e-07,,,PENDING
+DX074,delta,"[184.2773943455044, 184.2773943455044, 0.06, 0.015, 0.2140490102035526, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.5605126500589437,0.0001,,,PENDING
+DX075,gamma,"[184.2773943455044, 184.2773943455044, 0.06, 0.015, 0.2140490102035526, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.020042617817408084,0.0001,,,PENDING
+DX076,vega_unit,"[184.2773943455044, 184.2773943455044, 0.06, 0.015, 0.2140490102035526, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,35.92207701649627,0.0001,,,PENDING
+DX077,theta_year,"[184.2773943455044, 184.2773943455044, 0.06, 0.015, 0.2140490102035526, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,-19.71218459105488,0.0001,,,PENDING
+DX078,rho_unit,"[184.2773943455044, 184.2773943455044, 0.06, 0.015, 0.2140490102035526, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,23.300449298080874,0.0001,,,PENDING
+DX079,BSM independent quadrature,"[184.2773943455044, 184.2773943455044, 0.06, 0.015, 0.2140490102035526, 0.2465753424657534, ""put""]",discounted normal integral,6.767631418847198,1e-07,,,PENDING
+DX080,delta,"[184.2773943455044, 184.2773943455044, 0.06, 0.015, 0.2140490102035526, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-0.4357955513115134,0.0001,,,PENDING
+DX081,gamma,"[184.2773943455044, 184.2773943455044, 0.06, 0.015, 0.2140490102035526, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,0.020042617817408084,0.0001,,,PENDING
+DX082,vega_unit,"[184.2773943455044, 184.2773943455044, 0.06, 0.015, 0.2140490102035526, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,35.92207701649627,0.0001,,,PENDING
+DX083,theta_year,"[184.2773943455044, 184.2773943455044, 0.06, 0.015, 0.2140490102035526, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-11.571870779978864,0.0001,,,PENDING
+DX084,rho_unit,"[184.2773943455044, 184.2773943455044, 0.06, 0.015, 0.2140490102035526, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-21.470523307864628,0.0001,,,PENDING
+DX085,BSM independent quadrature,"[135.38690619684874, 135.38690619684874, 0.06, 0.015, 0.2389332563936458, 0.2465753424657534, ""call""]",discounted normal integral,7.117532236589196,1e-07,,,PENDING
+DX086,delta,"[135.38690619684874, 135.38690619684874, 0.06, 0.015, 0.2389332563936458, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.5586692587695146,0.0001,,,PENDING
+DX087,gamma,"[135.38690619684874, 135.38690619684874, 0.06, 0.015, 0.2389332563936458, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.02445698040960841,0.0001,,,PENDING
+DX088,vega_unit,"[135.38690619684874, 135.38690619684874, 0.06, 0.015, 0.2389332563936458, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,26.41085195684289,0.0001,,,PENDING
+DX089,theta_year,"[135.38690619684874, 135.38690619684874, 0.06, 0.015, 0.2389332563936458, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,-15.772742150278322,0.0001,,,PENDING
+DX090,rho_unit,"[135.38690619684874, 135.38690619684874, 0.06, 0.015, 0.2389332563936458, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,16.89508856601421,0.0001,,,PENDING
+DX091,BSM independent quadrature,"[135.38690619684874, 135.38690619684874, 0.06, 0.015, 0.2389332563936458, 0.2465753424657534, ""put""]",discounted normal integral,5.629112863676569,1e-07,,,PENDING
+DX092,delta,"[135.38690619684874, 135.38690619684874, 0.06, 0.015, 0.2389332563936458, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-0.43763894260094244,0.0001,,,PENDING
+DX093,gamma,"[135.38690619684874, 135.38690619684874, 0.06, 0.015, 0.2389332563936458, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,0.02445698040960841,0.0001,,,PENDING
+DX094,vega_unit,"[135.38690619684874, 135.38690619684874, 0.06, 0.015, 0.2389332563936458, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,26.41085195684289,0.0001,,,PENDING
+DX095,theta_year,"[135.38690619684874, 135.38690619684874, 0.06, 0.015, 0.2389332563936458, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-9.792128487558887,0.0001,,,PENDING
+DX096,rho_unit,"[135.38690619684874, 135.38690619684874, 0.06, 0.015, 0.2389332563936458, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-15.997733095975502,0.0001,,,PENDING
+DX097,BSM independent quadrature,"[113.87407421045988, 113.87407421045988, 0.06, 0.015, 0.2175121751563157, 0.2465753424657534, ""call""]",discounted normal integral,5.510844097498583,1e-07,,,PENDING
+DX098,delta,"[113.87407421045988, 113.87407421045988, 0.06, 0.015, 0.2175121751563157, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.5601976792421433,0.0001,,,PENDING
+DX099,gamma,"[113.87407421045988, 113.87407421045988, 0.06, 0.015, 0.2175121751563157, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.03192170296678628,0.0001,,,PENDING
+DX100,vega_unit,"[113.87407421045988, 113.87407421045988, 0.06, 0.015, 0.2175121751563157, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,22.20081853329658,0.0001,,,PENDING
+DX101,theta_year,"[113.87407421045988, 113.87407421045988, 0.06, 0.015, 0.2175121751563157, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,-12.332023111035904,0.0001,,,PENDING
+DX102,rho_unit,"[113.87407421045988, 113.87407421045988, 0.06, 0.015, 0.2175121751563157, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,14.370694027655826,0.0001,,,PENDING
+DX103,BSM independent quadrature,"[113.87407421045988, 113.87407421045988, 0.06, 0.015, 0.2175121751563157, 0.2465753424657534, ""put""]",discounted normal integral,4.25893294236146,1e-07,,,PENDING
+DX104,delta,"[113.87407421045988, 113.87407421045988, 0.06, 0.015, 0.2175121751563157, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-0.4361105221283138,0.0001,,,PENDING
+DX105,gamma,"[113.87407421045988, 113.87407421045988, 0.06, 0.015, 0.2175121751563157, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,0.03192170296678628,0.0001,,,PENDING
+DX106,vega_unit,"[113.87407421045988, 113.87407421045988, 0.06, 0.015, 0.2175121751563157, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,22.20081853329658,0.0001,,,PENDING
+DX107,theta_year,"[113.87407421045988, 113.87407421045988, 0.06, 0.015, 0.2175121751563157, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-7.3017224476734155,0.0001,,,PENDING
+DX108,rho_unit,"[113.87407421045988, 113.87407421045988, 0.06, 0.015, 0.2175121751563157, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-13.295494085711539,0.0001,,,PENDING
+DX109,BSM independent quadrature,"[120.78556068896158, 120.78556068896158, 0.06, 0.015, 0.2447601419507054, 0.2465753424657534, ""call""]",discounted normal integral,6.487217496946022,1e-07,,,PENDING
+DX110,delta,"[120.78556068896158, 120.78556068896158, 0.06, 0.015, 0.2447601419507054, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.5583629294600398,0.0001,,,PENDING
+DX111,gamma,"[120.78556068896158, 120.78556068896158, 0.06, 0.015, 0.2447601419507054, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,0.026764060950307964,0.0001,,,PENDING
+DX112,vega_unit,"[120.78556068896158, 120.78556068896158, 0.06, 0.015, 0.2447601419507054, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,23.56526841806478,0.0001,,,PENDING
+DX113,theta_year,"[120.78556068896158, 120.78556068896158, 0.06, 0.015, 0.2447601419507054, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,-14.341559648562436,0.0001,,,PENDING
+DX114,rho_unit,"[120.78556068896158, 120.78556068896158, 0.06, 0.015, 0.2447601419507054, 0.2465753424657534, ""call""]",analytic derivative; compare centered finite difference,15.029990631571067,0.0001,,,PENDING
+DX115,BSM independent quadrature,"[120.78556068896158, 120.78556068896158, 0.06, 0.015, 0.2447601419507054, 0.2465753424657534, ""put""]",discounted normal integral,5.1593226986398335,1e-07,,,PENDING
+DX116,delta,"[120.78556068896158, 120.78556068896158, 0.06, 0.015, 0.2447601419507054, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-0.43794527191041716,0.0001,,,PENDING
+DX117,gamma,"[120.78556068896158, 120.78556068896158, 0.06, 0.015, 0.2447601419507054, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,0.026764060950307964,0.0001,,,PENDING
+DX118,vega_unit,"[120.78556068896158, 120.78556068896158, 0.06, 0.015, 0.2447601419507054, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,23.56526841806478,0.0001,,,PENDING
+DX119,theta_year,"[120.78556068896158, 120.78556068896158, 0.06, 0.015, 0.2447601419507054, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-9.005949323991443,0.0001,,,PENDING
+DX120,rho_unit,"[120.78556068896158, 120.78556068896158, 0.06, 0.015, 0.2447601419507054, 0.2465753424657534, ""put""]",analytic derivative; compare centered finite difference,-14.31537236319928,0.0001,,,PENDING
+DX121,put-call parity,"[""ALP01"", 7, 45.79699011231235]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX122,put-call parity,"[""ALP01"", 60, 68.69548516846854]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX123,put-call parity,"[""ALP01"", 365, 52.339417271214124]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX124,put-call parity,"[""ALP02"", 30, 149.2132837176187]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX125,put-call parity,"[""ALP02"", 180, 122.08359576896075]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX126,put-call parity,"[""ALP06"", 7, 139.89661506159476]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX127,put-call parity,"[""ALP06"", 90, 110.75148692376253]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX128,put-call parity,"[""ALP06"", 365, 151.5546663167277]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX129,put-call parity,"[""ALP07"", 60, 225.9370973940932]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX130,put-call parity,"[""ALP07"", 365, 158.15596817586524]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX131,put-call parity,"[""ALP11"", 30, 467.209663090491]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX132,put-call parity,"[""ALP11"", 180, 355.9692671165646]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX133,put-call parity,"[""ALP12"", 7, 216.17641867423018]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX134,put-call parity,"[""ALP12"", 90, 176.87161527891558]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX135,put-call parity,"[""ALP12"", 365, 235.82882037188745]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX136,put-call parity,"[""ALP16"", 60, 175.06352462822917]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX137,put-call parity,"[""ALP16"", 180, 239.56061264915573]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX138,put-call parity,"[""ALP17"", 30, 135.38690619684874]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX139,put-call parity,"[""ALP17"", 180, 94.77083433779411]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX140,put-call parity,"[""ALP21"", 7, 119.56777792098288]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX141,put-call parity,"[""ALP21"", 90, 91.09925936836791]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX142,put-call parity,"[""ALP21"", 365, 125.26148163150587]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX143,put-call parity,"[""ALP22"", 60, 108.70700462006542]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX144,put-call parity,"[""ALP22"", 180, 144.9426728267539]",C-P-Sexp(-qT)+Kexp(-rT),0,1e-09,,,PENDING
+DX145,boundary pricing,"[100, 100, 0.06, 0.015, 0, 1, ""call""]",discounted payoff limit or BSM,4.334740601881393,1e-08,,,PENDING
+DX146,boundary pricing,"[100, 110, 0.06, 0.015, 0.2, 0, ""put""]",discounted payoff limit or BSM,10,1e-08,,,PENDING
+DX147,boundary pricing,"[100, 100, -0.02, 0, 0.2, 1, ""call""]",discounted payoff limit or BSM,7.076019176652636,1e-08,,,PENDING
+DX148,boundary pricing,"[100, 200, 0.06, 0.015, 0.2, 1, ""call""]",discounted payoff limit or BSM,0.004316763655473219,1e-08,,,PENDING
+DX149,boundary pricing,"[100, 20, 0.06, 0.015, 0.2, 1, ""call""]",discounted payoff limit or BSM,79.67590328862129,1e-08,,,PENDING
+DX150,invalid inputs,"[0, 100, 0.06, 0, 0.2, 1, ""call""]",reject domain,,0.0,INVALID_INPUT,,PENDING
+DX151,invalid inputs,"[100, 0, 0.06, 0, 0.2, 1, ""put""]",reject domain,,0.0,INVALID_INPUT,,PENDING
+DX152,invalid inputs,"[100, 100, 0.06, 0, 0.2, -1, ""call""]",reject domain,,0.0,INVALID_INPUT,,PENDING
+DX153,CRR tree,"{""id"": ""B001"", ""S"": 100, ""K"": 100, ""r"": 0.06, ""q"": 0.015, ""sigma"": 0.25, ""T"": 1, ""option_type"": ""call"", ""steps"": 1, ""u"": 1.2840254166877414, ""d"": 0.7788007830714049, ""p"": 0.5289272514772946}",backward induction,14.148013975136138,1e-08,,,PENDING
+DX154,CRR tree,"{""id"": ""B009"", ""S"": 100, ""K"": 100, ""r"": 0.06, ""q"": 0.015, ""sigma"": 0.25, ""T"": 1, ""option_type"": ""call"", ""steps"": 500, ""u"": 1.0112430734637468, ""d"": 0.9888819278383421, ""p"": 0.5012299637745681}",backward induction,11.900452155396623,1e-08,,,PENDING
+DX155,CRR tree,"{""id"": ""B017"", ""S"": 100, ""K"": 100, ""r"": 0.06, ""q"": 0.015, ""sigma"": 0.25, ""T"": 1, ""option_type"": ""put"", ""steps"": 250, ""u"": 1.0159370497211113, ""d"": 0.9843129554872654, ""p"": 0.5017396101964792}",backward induction,7.560849592634625,1e-08,,,PENDING
+DX156,CRR tree,"{""id"": ""B025"", ""S"": 100, ""K"": 110, ""r"": 0.06, ""q"": 0, ""sigma"": 0.25, ""T"": 0.5, ""option_type"": ""call"", ""steps"": 100, ""u"": 1.0178348443250573, ""d"": 0.9824776638130482, ""p"": 0.5040668100047936}",backward induction,4.405024626516744,1e-08,,,PENDING
+DX157,CRR tree,"{""id"": ""B033"", ""S"": 100, ""K"": 110, ""r"": 0.06, ""q"": 0, ""sigma"": 0.25, ""T"": 0.5, ""option_type"": ""put"", ""steps"": 50, ""u"": 1.0253151205244289, ""d"": 0.9753099120283326, ""p"": 0.5057526759366895}",backward induction,11.128542842301114,1e-08,,,PENDING
+DX158,CRR tree,"{""id"": ""B041"", ""S"": 100, ""K"": 90, ""r"": 0.06, ""q"": 0.05, ""sigma"": 0.25, ""T"": 1, ""option_type"": ""call"", ""steps"": 25, ""u"": 1.0512710963760241, ""d"": 0.9512294245007139, ""p"": 0.4915017371085038}",backward induction,15.134036823974917,1e-08,,,PENDING
+DX159,CRR tree,"{""id"": ""B049"", ""S"": 100, ""K"": 90, ""r"": 0.06, ""q"": 0.05, ""sigma"": 0.25, ""T"": 1, ""option_type"": ""put"", ""steps"": 10, ""u"": 1.0822659461667432, ""d"": 0.9239873097198342, ""p"": 0.486567184148737}",backward induction,4.852187802609005,1e-08,,,PENDING
+DX160,CRR tree,"{""id"": ""B057"", ""S"": 100, ""K"": 100, ""r"": -0.02, ""q"": 0, ""sigma"": 0.2, ""T"": 1, ""option_type"": ""call"", ""steps"": 5, ""u"": 1.0935646911485417, ""d"": 0.914440643607217, ""p"": 0.45536792438746415}",backward induction,7.47666555840295,1e-08,,,PENDING
+DX161,CRR tree,"{""id"": ""B065"", ""S"": 100, ""K"": 100, ""r"": -0.02, ""q"": 0, ""sigma"": 0.2, ""T"": 1, ""option_type"": ""put"", ""steps"": 2, ""u"": 1.151909910168909, ""d"": 0.8681234453945849, ""p"": 0.4296413095372354}",backward induction,8.176269149806519,1e-08,,,PENDING
+DX162,IV recovery,"""ALP01-7-0.90-C""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX163,IV recovery,"""ALP01-7-0.90-P""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX164,IV recovery,"""ALP01-7-0.95-C""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX165,IV recovery,"""ALP01-7-0.95-P""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX166,IV recovery,"""ALP01-7-1.00-C""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX167,IV recovery,"""ALP01-7-1.00-P""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX168,IV recovery,"""ALP01-7-1.05-C""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX169,IV recovery,"""ALP01-7-1.05-P""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX170,IV recovery,"""ALP01-7-1.10-C""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX171,IV recovery,"""ALP01-7-1.10-P""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX172,IV recovery,"""ALP01-7-1.20-C""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX173,IV recovery,"""ALP01-7-1.20-P""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX174,IV recovery,"""ALP01-30-0.70-C""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX175,IV recovery,"""ALP01-30-0.70-P""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX176,IV recovery,"""ALP01-30-0.80-C""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX177,IV recovery,"""ALP01-30-0.80-P""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX178,IV recovery,"""ALP01-30-0.90-C""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX179,IV recovery,"""ALP01-30-0.90-P""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX180,IV recovery,"""ALP01-30-0.95-C""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX181,IV recovery,"""ALP01-30-0.95-P""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX182,IV recovery,"""ALP01-30-1.00-C""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX183,IV recovery,"""ALP01-30-1.00-P""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX184,IV recovery,"""ALP01-30-1.05-C""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX185,IV recovery,"""ALP01-30-1.05-P""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX186,IV recovery,"""ALP01-30-1.10-C""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX187,IV recovery,"""ALP01-30-1.10-P""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX188,IV recovery,"""ALP01-30-1.20-C""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX189,IV recovery,"""ALP01-30-1.20-P""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX190,IV recovery,"""ALP01-30-1.30-C""",Brent price root,0.2401783737742244,1e-07,,,PENDING
+DX191,invalid IV premium,"[100, 100, 0.06, 0, 1, 110, ""call""]",premium must be below discounted spot,,0.0,INVALID_PREMIUM,,PENDING
+DX192,strategy max profit,"""covered call""",piecewise extrema,1407.1330351181623,1e-07,,,PENDING
+DX193,strategy max profit,"""protective put""",piecewise extrema,unbounded,1e-07,,,PENDING
+DX194,strategy max profit,"""bull call spread""",piecewise extrema,990.336698158959,1e-07,,,PENDING
+DX195,strategy max profit,"""bear put spread""",piecewise extrema,1060.7722347440247,1e-07,,,PENDING
+DX196,strategy max profit,"""bull put spread""",piecewise extrema,931.2277652559753,1e-07,,,PENDING
+DX197,strategy max profit,"""bear call spread""",piecewise extrema,1001.663301841041,1e-07,,,PENDING
+DX198,strategy max profit,"""long straddle""",piecewise extrema,unbounded,1e-07,,,PENDING
+DX199,strategy max profit,"""short straddle""",piecewise extrema,1389.7150898129944,1e-07,,,PENDING
+DX200,strategy max profit,"""long strangle""",piecewise extrema,unbounded,1e-07,,,PENDING
+DX201,strategy max profit,"""short strangle""",piecewise extrema,632.6586258225542,1e-07,,,PENDING
+DX202,strategy max profit,"""butterfly""",piecewise extrema,778.6109304419313,1e-07,,,PENDING
+DX203,strategy max profit,"""iron condor""",piecewise extrema,381.6066035327327,1e-07,,,PENDING
+DX204,strategy max profit,"""collar""",piecewise extrema,1179.6074444137703,1e-07,,,PENDING
+DX205,strategy max profit,"""long call""",piecewise extrema,unbounded,1e-07,,,PENDING
+DX206,strategy max profit,"""short call""",piecewise extrema,805.2701512596482,1e-07,,,PENDING
+DX207,strategy max profit,"""long put""",piecewise extrema,9411.555061446654,1e-07,,,PENDING
+DX208,strategy max profit,"""short put""",piecewise extrema,584.4449385533462,1e-07,,,PENDING
+DX209,strategy max profit,"""long stock""",piecewise extrema,unbounded,1e-07,,,PENDING
+DX210,strategy max profit,"""short stock""",piecewise extrema,9998.0,1e-07,,,PENDING
+DX211,MC statistical acceptance,"{""paths"": 10000, ""seed"": 14700, ""method"": ""plain"", ""option_type"": ""call"", ""estimate"": 12.060185573901819, ""se"": 0.18283676223822376, ""ci_low"": 11.7018255199149, ""ci_high"": 12.418545627888738, ""BSM"": 11.905316565736456, ""error"": 0.1548690081653632, ""runtime_seconds"": 0.000595959000008861}",abs(estimate-BSM) <= 4*estimated SE; same seed repeat exact,11.905316565736456,0.731347048952895,,,PENDING
+DX212,MC statistical acceptance,"{""paths"": 10000, ""seed"": 14700, ""method"": ""antithetic"", ""option_type"": ""put"", ""estimate"": 7.517692703457611, ""se"": 0.07812745147722065, ""ci_low"": 7.364562898562258, ""ci_high"": 7.6708225083529635, ""BSM"": 7.570575963855063, ""error"": -0.0528832603974525, ""runtime_seconds"": 0.00013214500000913176}",abs(estimate-BSM) <= 4*estimated SE; same seed repeat exact,7.570575963855063,0.3125098059088826,,,PENDING
+DX213,MC statistical acceptance,"{""paths"": 50000, ""seed"": 54700, ""method"": ""control"", ""option_type"": ""call"", ""estimate"": 11.917776440114798, ""se"": 0.03141137082064051, ""ci_low"": 11.856210153306343, ""ci_high"": 11.979342726923253, ""BSM"": 11.905316565736456, ""error"": 0.01245987437834195, ""runtime_seconds"": 0.0012681700000030105}",abs(estimate-BSM) <= 4*estimated SE; same seed repeat exact,11.905316565736456,0.12564548328256203,,,PENDING
+DX214,MC statistical acceptance,"{""paths"": 100000, ""seed"": 104700, ""method"": ""plain"", ""option_type"": ""call"", ""estimate"": 11.886467273802694, ""se"": 0.05701784340695631, ""ci_low"": 11.77471230072506, ""ci_high"": 11.998222246880328, ""BSM"": 11.905316565736456, ""error"": -0.018849291933761947, ""runtime_seconds"": 0.0014370190000363436}",abs(estimate-BSM) <= 4*estimated SE; same seed repeat exact,11.905316565736456,0.22807137362782523,,,PENDING
+DX215,MC statistical acceptance,"{""paths"": 100000, ""seed"": 104700, ""method"": ""antithetic"", ""option_type"": ""put"", ""estimate"": 7.57044939124471, ""se"": 0.024725445108489966, ""ci_low"": 7.52198751883207, ""ci_high"": 7.618911263657351, ""BSM"": 7.570575963855063, ""error"": -0.0001265726103527598, ""runtime_seconds"": 0.0008506449999572396}",abs(estimate-BSM) <= 4*estimated SE; same seed repeat exact,7.570575963855063,0.09890178043395986,,,PENDING
+DX216,MC statistical acceptance,"{""paths"": 250000, ""seed"": 254700, ""method"": ""control"", ""option_type"": ""call"", ""estimate"": 11.907129867754433, ""se"": 0.013965068615291563, ""ci_low"": 11.879758333268462, ""ci_high"": 11.934501402240404, ""BSM"": 11.905316565736456, ""error"": 0.0018133020179771364, ""runtime_seconds"": 0.010538358000019343}",abs(estimate-BSM) <= 4*estimated SE; same seed repeat exact,11.905316565736456,0.05586027446116625,,,PENDING
+DX217,digital payoff,"[100, 100, 0.06, 0.015, 0.25, 0.5, 10]",cash discount times N(d2),5.002756417890111,1e-08,,,PENDING
+DX218,Asian path payoff,"[95, 100, 110, 115, 100]","max(mean(fixings)-K,0)",5,1e-08,,,PENDING

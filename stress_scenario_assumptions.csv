@@ -1,0 +1,13 @@
+scenario,spot_shock,vol_change,rate_change,elapsed_days
+base,0.0,0.0,0.0,0
+spot+5%,0.05,0.0,0.0,0
+spot-5%,-0.05,0.0,0.0,0
+spot+15%,0.15,0.0,0.0,0
+spot-15%,-0.15,0.0,0.0,0
+vol+10pp,0.0,0.1,0.0,0
+vol-5pp,0.0,-0.05,0.0,0
+rate+2pp,0.0,0.0,0.02,0
+rate-2pp,0.0,0.0,-0.02,0
+time decay,0.0,0.0,0.0,30
+bearish,-0.15,0.15,0.01,7
+bullish,0.15,-0.05,-0.01,7
