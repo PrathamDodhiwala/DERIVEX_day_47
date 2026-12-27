@@ -1,5 +1,10 @@
 # DERIVEX — Day 47 / Options Research Studio
 
+[![Watch the demo](media/poster.jpg)](media/demo.mp4)
+
+▶ **[Watch the demo video](media/demo.mp4)**
+
+
 A local, offline research web app built from the Day 47 financial handoff. Python + NumPy, SciPy, pandas, standard-library HTTP server, HTML/CSS/JavaScript/Canvas. No API keys, Node install or internet required after Python dependency installation.
 
 ## Run (Windows)
